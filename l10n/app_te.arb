@@ -1,0 +1,17 @@
+{
+  "@@locale": "te",
+  "_comment": "Draft machine-assisted translations — MUST be reviewed by a native Telugu speaker before production use.",
+
+  "appName": "క్విక్‌టౌన్",
+  "homeSearchHint": "కిరాణా, గృహోపకరణాలు మరియు మరిన్నింటి కోసం వెతకండి",
+  "cartTitle": "మీ కార్ట్",
+  "checkoutTitle": "చెక్అవుట్",
+  "ordersTitle": "మీ ఆర్డర్‌లు",
+  "outOfServiceZone": "క్షమించండి, ఈ చిరునామాకు ఇంకా డెలివరీ చేయడం లేదు",
+  "otpSendCta": "OTP పంపండి",
+  "otpVerifyCta": "ధృవీకరించి కొనసాగించండి",
+  "codLabel": "డెలివరీ సమయంలో నగదు చెల్లింపు",
+  "onlinePaymentLabel": "ఆన్‌లైన్‌లో చెల్లించండి",
+  "orderPlacedTitle": "ఆర్డర్ చేయబడింది!",
+  "trackOrderCta": "ఆర్డర్‌ను ట్రాక్ చేయండి"
+}

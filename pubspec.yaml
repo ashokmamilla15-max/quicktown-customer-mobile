@@ -1,0 +1,37 @@
+name: quicktown_customer
+description: QuickTown customer mobile app — multilingual hyperlocal quick-commerce.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+# NOTE: dependency versions are intentionally left unpinned (no ^x.y.z)
+# because this scaffold was authored without network access to resolve
+# pub.dev versions. Run `flutter pub add <package>` locally for each
+# entry below so pubspec.lock is generated correctly, rather than
+# trusting these as final.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # Added as each feature is implemented (Phase 6+):
+  # dio                     — HTTP client
+  # flutter_riverpod        — state management
+  # go_router                — navigation
+  # google_maps_flutter      — maps / address pin
+  # geolocator                — GPS location
+  # firebase_messaging       — push notifications
+  # flutter_secure_storage   — token storage
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+  generate: true # enables flutter_gen for l10n ARB files

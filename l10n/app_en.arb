@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appName": "QuickTown",
+  "@appName": { "description": "App name shown on splash/home" },
+
+  "homeSearchHint": "Search for groceries, household & more",
+  "cartTitle": "Your Cart",
+  "checkoutTitle": "Checkout",
+  "ordersTitle": "Your Orders",
+  "outOfServiceZone": "Sorry, we don't deliver to this address yet",
+  "otpSendCta": "Send OTP",
+  "otpVerifyCta": "Verify & Continue",
+  "codLabel": "Cash on Delivery",
+  "onlinePaymentLabel": "Pay Online",
+  "orderPlacedTitle": "Order placed!",
+  "trackOrderCta": "Track Order"
+}

@@ -1,0 +1,17 @@
+{
+  "@@locale": "hi",
+  "_comment": "Draft machine-assisted translations — MUST be reviewed by a native Hindi speaker before production use.",
+
+  "appName": "क्विकटाउन",
+  "homeSearchHint": "किराना, घरेलू सामान और अधिक खोजें",
+  "cartTitle": "आपकी कार्ट",
+  "checkoutTitle": "चेकआउट",
+  "ordersTitle": "आपके ऑर्डर",
+  "outOfServiceZone": "क्षमा करें, हम अभी इस पते पर डिलीवरी नहीं करते",
+  "otpSendCta": "OTP भेजें",
+  "otpVerifyCta": "सत्यापित करें और जारी रखें",
+  "codLabel": "डिलीवरी पर नकद भुगतान",
+  "onlinePaymentLabel": "ऑनलाइन भुगतान करें",
+  "orderPlacedTitle": "ऑर्डर दे दिया गया है!",
+  "trackOrderCta": "ऑर्डर ट्रैक करें"
+}
